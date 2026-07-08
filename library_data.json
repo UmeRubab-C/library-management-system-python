@@ -1,0 +1,19 @@
+{
+    "books": [
+        {
+            "book_id": "2047",
+            "title": "AlChemist",
+            "author": "unknown",
+            "total_copies": 500,
+            "available_copies": 500
+        }
+    ],
+    "members": [
+        {
+            "member_id": "2074",
+            "name": "Ume Rubab",
+            "type": "Student",
+            "borrowed_books": []
+        }
+    ]
+}
